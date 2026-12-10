@@ -20,6 +20,8 @@
 
 실제 프런티어 모델로 돌린 기록은 [시연 문서](https://github.com/tttksj404/ax-ontology-starter/blob/main/docs/FRONTIER_DEMO.md)에 있습니다. 기밀 계약서와 기밀 고객원장을 claude-opus-5-5로 처리했고, 전송본에서 원문 값은 0건이었습니다.
 
+폐쇄망이면 외부 호출 대신 승인된 망연계로 변환된 요청 파일만 왕복합니다. 방법과 실측은 [폐쇄망 문서](https://github.com/tttksj404/ax-ontology-starter/blob/main/docs/AIRGAP_FRONTIER.md)에 있습니다.
+
 ## 원자료
 
 **측정 방법**: 별(stars)·마지막 push·라이선스는 2026-12-10에 GitHub REST API(`/repos/OWNER/NAME`)로 직접 측정했다. 논문은 WebSearch로 arXiv ID와 제목을 확인한 것만 실었다. 미확인 항목은 "미측정"으로 표기한다. 라이선스 `NA`/`NOASSERTION`은 SPDX 식별이 안 된 경우이며 사용 전 LICENSE 파일을 직접 확인한다. 각 표는 별 내림차순이다.
