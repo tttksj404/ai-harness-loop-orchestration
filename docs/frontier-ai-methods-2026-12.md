@@ -14,7 +14,9 @@
 | 6 | 도구 응답을 잘라 토큰을 줄이고, 구조화 출력(스키마)으로 후처리 오류를 막는다 | SWE-agent ACI, 도구 작성 가이드 | 하네스 도구 계약 |
 | 7 | 자동 채점이 되는 최적화 문제에서만 진화 탐색(OpenEvolve·ShinkaEvolve)을 쓴다 | AlphaEvolve, ShinkaEvolve, DGM | 측정형 과제 전용 |
 
-민감 데이터가 섞이면 2·5단계의 병렬 호출도 사내 모델로만 보냅니다. 등급별 경로는 [한국 기업 엑셀·법무 AX 보안 도입 플레이북](https://github.com/tttksj404/ax-ontology-starter/blob/main/docs/KOREA_SECURE_AX_PLAYBOOK.md)을 따릅니다.
+## 보안 이슈가 있는 데이터에서도 프런티어 모델 쓰기
+
+민감 데이터 때문에 프런티어 모델을 포기하지 않습니다. 등급이 높을수록 모델이 보는 데이터 형태를 바꿉니다. 공개·내부 데이터는 개인정보를 토큰으로 바꿔 보내고(`MASK`), 민감 데이터는 무보존 경로면 금액·날짜를 크기·상대 시점 힌트 토큰으로 바꿉니다(`GENERALIZE`). 무보존이 아니거나 기밀이면 주소·사건번호·고유명사까지 추상화하고(`ABSTRACT`), 엑셀은 열 스키마와 가짜 행만 보내 코드를 받은 뒤 사내에서 실행합니다(`SCHEMA_ONLY`). 위 1~7단계의 병렬 생성·검증 루프도 이 게이트웨이를 거쳐 그대로 씁니다. 구현과 경로별(Bedrock 서울 in-region, Azure Korea Central, global 프로파일) 설정은 [보안 이슈가 있어도 프런티어 모델을 쓰는 방법](https://github.com/tttksj404/ax-ontology-starter/blob/main/docs/FRONTIER_MODEL_SECURE_USE.md)에 있습니다.
 
 ## 원자료
 
