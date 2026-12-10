@@ -18,6 +18,8 @@
 
 민감 데이터 때문에 프런티어 모델을 포기하지 않습니다. 등급이 높을수록 모델이 보는 데이터 형태를 바꿉니다. 공개·내부 데이터는 개인정보를 토큰으로 바꿔 보내고(`MASK`), 민감 데이터는 무보존 경로면 금액·날짜를 크기·상대 시점 힌트 토큰으로 바꿉니다(`GENERALIZE`). 무보존이 아니거나 기밀이면 주소·사건번호·고유명사까지 추상화하고(`ABSTRACT`), 엑셀은 열 스키마와 가짜 행만 보내 코드를 받은 뒤 사내에서 실행합니다(`SCHEMA_ONLY`). 위 1~7단계의 병렬 생성·검증 루프도 이 게이트웨이를 거쳐 그대로 씁니다. 구현과 경로별(Bedrock 서울 in-region, Azure Korea Central, global 프로파일) 설정은 [보안 이슈가 있어도 프런티어 모델을 쓰는 방법](https://github.com/tttksj404/ax-ontology-starter/blob/main/docs/FRONTIER_MODEL_SECURE_USE.md)에 있습니다.
 
+실제 프런티어 모델로 돌린 기록은 [시연 문서](https://github.com/tttksj404/ax-ontology-starter/blob/main/docs/FRONTIER_DEMO.md)에 있습니다. 기밀 계약서와 기밀 고객원장을 claude-opus-5-5로 처리했고, 전송본에서 원문 값은 0건이었습니다.
+
 ## 원자료
 
 **측정 방법**: 별(stars)·마지막 push·라이선스는 2026-12-10에 GitHub REST API(`/repos/OWNER/NAME`)로 직접 측정했다. 논문은 WebSearch로 arXiv ID와 제목을 확인한 것만 실었다. 미확인 항목은 "미측정"으로 표기한다. 라이선스 `NA`/`NOASSERTION`은 SPDX 식별이 안 된 경우이며 사용 전 LICENSE 파일을 직접 확인한다. 각 표는 별 내림차순이다.
