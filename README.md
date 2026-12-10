@@ -85,6 +85,8 @@ AI는 사용자 시나리오·위험 시나리오·질문·코드 후보를 빠�
 
 ## 최신 에이전트 흐름을 읽는 기준
 
+2026-12-10 기준으로 별 수를 다시 잰 코딩 에이전트·오케스트레이션·평가·RAG·MCP 저장소와 테스트타임 컴퓨트·자기개선 논문, 근거가 있는 성능 기법 12개는 [프런티어 AI 최고 성능 활용법 카탈로그](docs/frontier-ai-methods-2026-12.md)에 정리했습니다.
+
 최근 에이전트 플랫폼은 모델 호출을 넘어 도구, 승인, handoff, tracing, sandbox, 장기 실행 복구, evals를 함께 다루는 방향으로 발전하고 있습니다. 이 저장소에서는 이를 유행어로 나열하지 않고, 실제 업무에서 필요한 권한 경계·실패 상태·평가·사람의 책임으로 번역합니다.
 
 - [OpenAI: The next evolution of the Agents SDK](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)
